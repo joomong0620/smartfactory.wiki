@@ -27,8 +27,6 @@
 <img width="399" height="393" alt="image" src="https://github.com/user-attachments/assets/b9e59feb-fc16-489e-beee-5031850e93fe" />
 
 
-#### 알고리즘 동작 과정
-<img width="595" height="314" alt="image" src="https://github.com/user-attachments/assets/3480c869-cc11-4f72-94ab-038d42d2fcf1" />
 
 ---
 
@@ -129,7 +127,8 @@ def get_hand_detection(request):
 <details>
 <summary>Image</summary>
 
-<img width="651" height="454" alt="image" src="https://github.com/user-attachments/assets/9c250ea8-4f0b-4a23-be54-aeaab8624610" />
+#### 알고리즘 동작 과정
+<img width="595" height="314" alt="image" src="https://github.com/user-attachments/assets/3480c869-cc11-4f72-94ab-038d42d2fcf1" />
 
 
 </details>
