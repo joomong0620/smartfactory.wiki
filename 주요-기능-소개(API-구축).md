@@ -87,7 +87,7 @@ def update_profile(request):
 <details>
 <summary>Image</summary>
 
-<img width="1858" height="270" alt="image" src="https://github.com/user-attachments/assets/91b2da12-425c-40ea-b0ff-0c33001fc19e" />
+<img width="1858" height="250" alt="image" src="https://github.com/user-attachments/assets/91b2da12-425c-40ea-b0ff-0c33001fc19e" />
 
 
 </details>
