@@ -3,9 +3,9 @@
 
 <img width="721" height="422" alt="image" src="https://github.com/user-attachments/assets/1dc5623b-eaf8-42e9-9224-51b234e63fa1" />
 
-
-
 제품 반죽을 모니터링해서 불량품을 감지하여 품질의 생산성을 높인다
+
+
 ---
 
 
